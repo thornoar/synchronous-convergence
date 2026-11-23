@@ -26,7 +26,7 @@ if(landscape) {
 }
 
 texpreamble("\paperwidth="+string(pagewidth)+"bp");
-texpreamble("\paperheight"+string(pageheight)+"bp");
+texpreamble("\paperheight="+string(pageheight)+"bp");
 
 real whr = pagewidth/pageheight;
 size(pagewidth,pageheight,IgnoreAspect);
